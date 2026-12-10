@@ -3,14 +3,14 @@
 // ───────────────────────────────────────────────────────────────
 export const site = {
   name: "Лаванда",
-  city: "[ГОРОД]",
+  city: "Усть-Каменогорск",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://lavanda-salon.ru",
   description:
     "Салон красоты «Лаванда»: волосы, ногти, брови и ресницы, уход за лицом. Бережно, точно, со вкусом.",
   /** Номер WhatsApp в международном формате, только цифры */
-  whatsapp: "79990000000",
-  phone: "+7 (999) 000-00-00",
-  phoneHref: "tel:+79990000000",
+  whatsapp: "70000000000",
+  phone: "+7 (000) 000-00-00",
+  phoneHref: "tel:+70000000000",
   instagram: "lavanda.salon",
   address: "ул. Цветочная, 12",
   hours: [
@@ -18,7 +18,7 @@ export const site = {
     { d: "Сб — Вс", t: "10:00 — 20:00" },
   ],
   /** Поисковая строка для карты (Яндекс) */
-  mapQuery: "[ГОРОД], ул. Цветочная, 12",
+  mapQuery: "Усть-Каменогорск, ул. Цветочная, 12",
 };
 
 export const instagramUrl = `https://instagram.com/${site.instagram}`;

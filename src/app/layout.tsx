@@ -46,7 +46,7 @@ const jsonLd = {
   url: site.url,
   image: `${site.url}/og.jpg`,
   telephone: site.phone,
-  address: { "@type": "PostalAddress", addressLocality: site.city, streetAddress: site.address, addressCountry: "RU" },
+  address: { "@type": "PostalAddress", addressLocality: site.city, streetAddress: site.address, addressCountry: "KZ" },
   openingHours: ["Mo-Fr 10:00-21:00", "Sa-Su 10:00-20:00"],
   sameAs: [`https://instagram.com/${site.instagram}`],
 };
