@@ -4,7 +4,7 @@
 export const site = {
   name: "Лаванда",
   city: "Усть-Каменогорск",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://lavanda-salon.ru",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://qmush-salon.vercel.app",
   description:
     "Салон красоты «Лаванда»: волосы, ногти, брови и ресницы, уход за лицом. Бережно, точно, со вкусом.",
   /** Номер WhatsApp в международном формате, только цифры */
@@ -17,7 +17,7 @@ export const site = {
     { d: "Пн — Пт", t: "10:00 — 21:00" },
     { d: "Сб — Вс", t: "10:00 — 20:00" },
   ],
-  /** Поисковая строка для карты (Яндекс) */
+  /** Поисковая строка для карты */
   mapQuery: "Усть-Каменогорск, ул. Цветочная, 12",
 };
 

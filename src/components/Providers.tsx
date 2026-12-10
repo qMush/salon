@@ -30,6 +30,8 @@ export function Providers({ children }: { children: React.ReactNode }) {
     if ("scrollRestoration" in history) history.scrollRestoration = "manual";
     window.scrollTo(0, 0);
     if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    // На телефоне — родной скролл: Lenis там не нужен и только нагружает кадр
+    if (!matchMedia("(hover: hover) and (pointer: fine)").matches) return;
 
     const l = new Lenis({ duration: 1.3, easing: (t) => 1 - Math.pow(1 - t, 4), smoothWheel: true });
     l.on("scroll", ScrollTrigger.update);

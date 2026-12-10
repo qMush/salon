@@ -60,7 +60,7 @@ export function Header() {
       <header
         ref={bar}
         className={`fixed inset-x-0 top-0 z-50 transition-[background-color,backdrop-filter,box-shadow] duration-700 ease-silk ${
-          scrolled && !open ? "bg-cream/70 shadow-[0_1px_0_rgba(184,151,106,0.25)] backdrop-blur-md" : ""
+          scrolled && !open ? "bg-cream/95 shadow-[0_1px_0_rgba(184,151,106,0.25)] lg:bg-cream/70 lg:backdrop-blur-md" : ""
         }`}
       >
         <div className="container-x flex h-[72px] items-center justify-between gap-6 lg:h-[84px]">
